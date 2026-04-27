@@ -1,0 +1,18 @@
+{
+  "app_version": "1.0.0",
+  "force_update": false,
+  "theme": {"primary_color": "#1565C0", "app_name": "CST Department"},
+  "home_buttons": [
+    {"id": "notice", "title": "📢 Notice Board", "icon": "campaign", "color": "#F44336", "enabled": true},
+    {"id": "routine", "title": "📅 Class Routine", "icon": "calendar_today", "color": "#4CAF50", "enabled": true},
+    {"id": "teachers", "title": "🧑‍🏫 Teachers", "icon": "school", "color": "#009688", "enabled": true},
+    {"id": "result", "title": "📊 Result", "icon": "bar_chart", "color": "#2196F3", "enabled": true}
+  ],
+  "notices": [
+    {"id": "1", "title": "স্বাগতম", "details": "এটা CST App", "date": "27 April, 2026", "category": "General", "image_url": ""},
+    {"id": "2", "title": "মিডটার্ম", "details": "5 মে থেকে শুরু", "date": "27 April, 2026", "category": "Exam", "image_url": ""}
+  ],
+  "routine": {"Sunday": ["Math - 9AM"], "Monday": ["CSE - 10AM"]},
+  "teachers": [{"name": "Karim Sir", "subject": "CSE", "phone": "01712345678", "email": "", "image": ""}],
+  "popup_message": {"show": false, "title": "", "message": ""}
+}
